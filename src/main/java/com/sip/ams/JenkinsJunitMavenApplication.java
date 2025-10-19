@@ -10,6 +10,9 @@ public class JenkinsJunitMavenApplication {
 		SpringApplication.run(JenkinsJunitMavenApplication.class, args);
 		
 		System.out.println("Le calcul donne : " +Calculatrice.somme(10, 5));
+		System.out.println("Le calcul donne : " +Calculatrice.produit(10, 5));
+		
+		System.out.println("Fin du programme : V1.0.0");
 	}
 
 }
